@@ -1,4 +1,4 @@
-RESTEasy hello world example tutorial shows how to create simple hello world rest web service with RESTEasy.
+In this tutorial, we will learn how to create a JAX-RS CRUD example with RESTEasy. The Create, Read, Update, and Delete (CRUD) are the four basic functions of persistent storage.
 
 Before getting started, I would like to give you an overview of JAX-RS Java API.
 
@@ -35,11 +35,14 @@ RESTEasy provides tighter integration with the JBoss Application Server but we c
 
 # Development Steps
 1. Create a Maven Web project in Eclipse IDE
-1. Add maven dependencies
-1. Create a HelloWorld model class
-1. Create HelloWorldResource class
-1. Create Application Class 
+1. Add Maven Dependencies
+1. Project Structure
+1. Create a User model class
+1. Create a UserService class
+1. Create a UserResource class
+1. Create a Application Class
 1. RESTEasy Client for REST API
+1. Conclusion
 
 # 1. Create a Maven Web project in Eclipse IDE
 Refer below guide to create a web project in eclipse IDE:
